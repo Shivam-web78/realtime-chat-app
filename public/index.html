@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Basic Chat App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="login">
+  <h2>Enter Username</h2>
+  <input id="usernameInput" placeholder="Your name" />
+  <button onclick="joinChat()">Join</button>
+</div>
+
+<div id="chatApp" class="hidden">
+  <div class="sidebar">
+    <h3>Users</h3>
+    <ul id="users"></ul>
+  </div>
+
+  <div class="chat">
+    <div id="messages"></div>
+    <div class="input-area">
+      <input id="messageInput" placeholder="Type a message..." 
+      onkeydown="handleEnter(event)"/>
+      <button onclick="sendMessage()">Send</button>
+    </div>
+  </div>
+</div>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

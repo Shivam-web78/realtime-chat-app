@@ -1,0 +1,82 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #8db5de;
+}
+
+.hidden {
+  display: none;
+}
+
+#login {
+  height: 20vh;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+#login input {
+  padding: 10px;
+  width: 300px;
+  margin-bottom: 10px;
+}
+
+#chatApp {
+  display: flex;
+  height: 100vh;
+}
+
+.sidebar {
+  width: 15%;
+  background: #2c3e50;
+  color: white;
+  padding: 10px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.chat {
+  width: 75%;
+  display: flex;
+  flex-direction: column;
+}
+
+#messages {
+  flex: 1;
+  padding: 10px;
+  overflow-y: auto;
+}
+
+.message {
+  margin-bottom: 10px;
+}
+
+.message.me {
+  text-align: right;
+}
+
+.time {
+  font-size: 0.75em;
+  color: gray;
+}
+
+.input-area {
+  display: flex;
+  padding: 10px;
+  background: #ddd;
+ 
+}
+
+.input-area input {
+  flex: 1;
+  padding: 10px;
+}
+
+.input-area button {
+  padding: 10px 20px;
+}
